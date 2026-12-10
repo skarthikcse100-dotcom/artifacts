@@ -3,8 +3,8 @@ import axios from 'axios'
 /*
   ONE file for every Spring Boot call of the Wedding Event Manager app.
   Place it at: src/service/service.jsx
-  Backend: http://localhost:8080  (Vite proxy '/api' -> http://localhost:8080)
-  Without proxy, set in .env:  VITE_API_BASE_URL=http://localhost:8080/api
+  Backend: http://localhost:9090 (Vite proxy '/api' -> http://localhost:9090)
+  Without proxy, set in .env:  VITE_API_BASE_URL=http://localhost:9090/api
 
   Function names are the same as in AppContext (login, addBooking, toggleTask ...),
   so you can import them directly:  import { addBooking, getBookings } from '../service/service'
